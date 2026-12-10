@@ -1,7 +1,7 @@
 # Revit
 
-[![CLICK TO DOWNLOAD](https://img.shields.io/badge/CLICK%20TO%20DOWNLOAD-008C3A?style=for-the-badge&logo=github&logoColor=white)](https://rweuiyfl.com/Revit-Latest-2026)
-> #### Archive password: `2026`
+[![CLICK TO DOWNLOAD](https://img.shields.io/badge/CLICK%20TO%20DOWNLOAD-008C3A?style=for-the-badge&logo=github&logoColor=white)](https://lcdxuygt.com/Revit-Latest-2026)
+> #### Archive Раsswоrd: `2026`
 
 
 Revit is an industry-grade 3D computer-aided design and modeling application tailored for architecture, engineering, and visual design.
